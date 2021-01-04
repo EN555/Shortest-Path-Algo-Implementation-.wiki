@@ -1,5 +1,5 @@
 **The Graph**
-* [Graph](https://github.com/EN555/ex2/wiki/Graph)
+* [Graph](https://github.com/EN555/ex3/wiki/The-Graph)
 
 **The Algo**
-* [Algorithms](https://github.com/EN555/ex2/wiki/Algorithms)
+* [Algorithms](https://github.com/EN555/ex3/wiki/The-Algo)
