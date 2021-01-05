@@ -1,6 +1,6 @@
 ## [Graph](https://github.com/EN555/ex2/blob/master/api/api/DWGraph_DS.java)
 
-The graph is directed weighted graph, it's mean that all the edges are direct and for every 
+The graph is directed weighted (positive weight) graph, it's mean that all the edges are direct and for every 
 edge have weight.
 
 For example:
@@ -8,7 +8,7 @@ For example:
 ![image](https://user-images.githubusercontent.com/61500507/101994684-d5080680-3ccc-11eb-83d4-8457d5b0299c.png)
 
 
-The Graph class composed of two classes:
+The Graph class composed of of Node class:
 
 ***
 ### [Node](https://github.com/EN555/ex2/blob/master/api/api/Node.java)
