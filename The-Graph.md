@@ -1,4 +1,4 @@
-## [Graph](https://github.com/EN555/ex2/blob/master/api/api/DWGraph_DS.java)
+## Graph
 
 The graph is directed weighted (positive weight) graph, it's mean that all the edges are direct and for every 
 edge have weight.
@@ -8,10 +8,10 @@ For example:
 ![image](https://user-images.githubusercontent.com/61500507/101994684-d5080680-3ccc-11eb-83d4-8457d5b0299c.png)
 
 
-The Graph class composed of of Node class:
+The Graph class composed of of Node class and DiGraphInterface:
 
 ***
-### [Node](https://github.com/EN555/ex2/blob/master/api/api/Node.java)
+### Node
 
 The node class contains six parameters:
 1. key - represent the specific ID of cuurent node.
@@ -23,19 +23,6 @@ The node class contains six parameters:
 
 All the operation on the node need to do from the graph class. 
 ***
-
-### [Edge](https://github.com/EN555/ex2/blob/master/api/api/Edge.java)
-
-The edge class contains five parameters:
-1. src - the node that the edge start from.
-2. dest - the node that the edge connect with her.
-3. weight - the weight of th cuurent edge.
-4. info - local sign for algorithms.
-5. tag - local sign for algorithms.
-
-All the operation on the edge need to do from the graph class. 
-
-***
 ### The Graph
 
 The graph composed of two fields:
@@ -45,20 +32,63 @@ The graph composed of two fields:
 
 In graph class have some important operations:
 
-```
-addNode
-```
-
-The fuction allow yow to add nodes to the graph, every node with specific ID, they will keep in hashmap according to their key, the class will keep al the nodes in hashmap <Integer,Node>, the integer represent the ID of the key, and the Node that have this key. 
 
 ```
-connect
+def v_size(self) -> int:
+```
+
+return the number of nodes in the graph.
+
+```
+def e_size(self) -> int:
+```
+
+return the number of edges.
+
+```
+def get_all_v(self) -> dict:
+```
+
+return all nodes of the graph.
+
+```
+def all_in_edges_of_node(self, id1: int) -> dict:
+```
+
+return all the nodes that diect on the current node.
+
+```
+def all_out_edges_of_node(self, id1: int) -> dict:
+```
+return all the nodes that strated from the current node.
+
+```
+def get_mc(self) -> int:
+```
+
+return the number of mode in the graph.
+
+```
+def add_edge(self, id1: int, id2: int, weight: float) -> bool:
 ```
 
 The fuction allow you to connect between two node, you need to put positive weight to the edge and to determine direct for the edge, the function will create the edge automatically and update every node in their neighbor, the new edge will keep in hashmap <String,edge_data> , the String represent the src of the edge and her destination, it's look like that "src,dest" , and the edge that represent this src and destination.
 
 ```
-removeNode
+def add_node(self, node_id: int, pos: tuple = None) -> bool:
+```
+
+The fuction allow yow to add nodes to the graph, every node with specific ID, they will keep in hashmap according to their key, the class will keep al the nodes in hashmap <Integer,Node>, the integer represent the ID of the key, and the Node that have this key. 
+
+```
+def remove_node(self, node_id: int) -> bool:
 ```
 
 The function allow you to enter node and automatically the function remove all the edges the dependent on her, the function will update the hashmap of the edges and the nodes class, and the function at the end of the proccess will return the node that removed.
+
+```
+def remove_edge(self, node_id1: int, node_id2: int) -> bool:
+```
+
+remove specific edge and return true if it's succeed, either return false.
+
