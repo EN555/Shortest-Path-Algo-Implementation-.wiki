@@ -14,12 +14,13 @@ The Graph class composed of of Node class and DiGraphInterface:
 ### Node
 
 The node class contains six parameters:
-1. key - represent the specific ID of cuurent node.
-2. tag - local sighns for specific goals.
-3. info - local sighns for specific goals.
-4. location - the location of node contains (x,y,z) in the graph.
-5. weight - local sighns for specific goals.
-6. neighbors - nodes that have edge from the cuurent node to another node.
+1. key - represent the speical key
+2. tag - use for algorithms
+3. info - use for algorithms
+4. pos - the speical loccation of the node
+5. neighbor_objects - dictionary of all the neighbors 
+6. neighbor_weight -  dictionary of all weights of the neighbors 
+7. connect_to_him -  dictionary of all the neighbors that direct to him    
 
 All the operation on the node need to do from the graph class. 
 ***
