@@ -7,12 +7,41 @@ algorithms in python, java, and networkx, and make sure they all give the same o
 The 'run-time' part is simple - we run the algorithms on different graphs,
 and compare the time the algorithm took to finish its work.
 ### correctness
+in this part we will compare the outputs of the different implementations, to make sure we get the right answer.
+for convenience, we will use a small graph - G_100_800.
 
-//fill something here//
+##### shortest path
+Find the shortest path between two random nodes - 50 and 71.
+
+python :  41.891541766933635, [50, 79, 7, 6, 15, 72, 71]
+
+java : 41.891541766933635 , [50, 79, 7, 6, 15, 72, 71]
+
+networkx :  41.891541766933635, [50, 79, 7, 6, 15, 72, 71]
+
+
+##### SCC
+find the strongly connected component of a random node - 25
+
+python : [0, 1, 2, 3, ... , 97 , 98 , 99] (all the nodes in the graph)
+
+java :  [0, 1, 2, 3, ... , 97 , 98 , 99] (all the nodes in the graph)
+
+##### SCC's
+find all of the strongly connected components in the graph
+
+python : [[0, 1, 2, 3, ... , 97 , 98 , 99]] (the graph is strongly connected -> one SCC)
+
+java : [[0, 1, 2, 3, ... , 97 , 98 , 99]] (the graph is strongly connected -> one SCC)
+
+networkx : [[0, 1, 2, 3, ... , 97 , 98 , 99]] (the graph is strongly connected -> one SCC)
+
+ ==> all outputs are the same!
 
 ### run - time
 The following graphs show run-time performance of the different algorithms, in the three implementations.
-*note - netwotkx doesn't have an implementation for finding the SCC of a node. all times are given in seconds
+*note - netwotkx doesn't have an implementation for finding the SCC of a node. all times are given in seconds.
+the tests were run on a computer with  intel-i5(8th gen), 4 cores, 8 logistic processors, and 16 GB of RAM.  
 
 
 ![G_100_800_0](https://user-images.githubusercontent.com/61461447/104014875-6e3b1780-51bc-11eb-9bcf-a2e15dcd86ea.png)
