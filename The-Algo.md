@@ -1,6 +1,6 @@
 ## Graph Agorithms
 
-For to use in the class you need to init the class with specific graph and after that you can operate all the akgorithms on the graph.
+For to use in the class you need to init the class with specific graph and after that you can operate all the algorithms on the graph.
 The class contain some algorithms:
 
 
