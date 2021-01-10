@@ -40,13 +40,34 @@ The algoritm using at dfs algorithm. for two check if the graph is connected he 
 Save
 ```
 
-The function generate Json file from the graph that in the class, the function will export the .txt new file to the project file, the json will contain all the edges in array and after that all the nodes in array.
-
-![image](https://user-images.githubusercontent.com/61500507/102007855-1c29e200-3d35-11eb-8bfe-c62a02b4a6d5.png)
 
 
 ```
-load
+def get_graph(self) -> GraphInterface:
+```
+
+```
+def load_from_json(self, file_name: str) -> bool:
 ```
 
 The function get the name of the file and create path to the file that must be in the project file, for to read the json we create desrializeble function that know how to read Json object and to load the class in this graph. The function will distinguish if the graph is null or not, it the graph is null the function won't update the file in the class.
+
+```
+def save_to_json(self, file_name: str) -> bool:
+```
+
+```
+def shortest_path(self, id1: int, id2: int) -> (float, list):
+```
+
+```
+def connected_component(self, id1: int) -> list:
+```
+
+```
+def connected_components(self) -> List[list]:
+```
+
+```
+def plot_graph(self) -> None:
+```
