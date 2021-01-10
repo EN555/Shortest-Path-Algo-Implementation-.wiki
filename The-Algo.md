@@ -29,13 +29,18 @@ The run Time of the algorithm is O(|E|+|V|log|V|).
 def connected_component(self, id1: int) -> list:
 ```
 
+use at connected_components function at move in iter on the list of list of all the scc and return the specify that contain the id1.
+
 ```
 def connected_components(self) -> List[list]:
 ```
 
-The algoritm using at dfs algorithm. for two check if the graph is connected he do twice dfs,  the forst time on original grpah and at the second time he operate the dfs on the invesre graph, after that he finish that he can know if have almost single scc, if have there he return true, else he returen false, the akgorithm not waste time to count all the scc becauste that the goal of the function is only to check if have there more than single scc.
+The algoritm using at dfs algorithm. for two check if the graph is connected he do twice dfs,  the fןrst time on original grpah and at the second time he operate the dfs on the invesre graph, after that he finish that he can know if have almost single scc, if have there he return true, else he returen false, the akgorithm not waste time to count all the scc becauste that the goal of the function is only to check if have there more than single scc.
 
+The run Time of the algorithm is O(|E||V|).
 
 ```
 def plot_graph(self) -> None:
 ```
+
+use at matplotlib and plot the graph, with the nodes id and the arrows from nodes to nodes. 
